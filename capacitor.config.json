@@ -1,0 +1,7 @@
+{
+  "appId": "com.cornermart.game",
+  "appName": "Corner Mart",
+  "webDir": "www",
+  "backgroundColor": "#10201d",
+  "android": { "allowMixedContent": false }
+}

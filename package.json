@@ -1,0 +1,12 @@
+{
+  "name": "corner-mart",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Corner Mart \u2013 3D Cashier Sim (website + Android APK)",
+  "scripts": {},
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/cli": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  }
+}
